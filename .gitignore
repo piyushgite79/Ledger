@@ -1,0 +1,29 @@
+# dependencies
+node_modules/
+Frontend/**/node_modules/
+
+# next.js / build output
+.next/
+Frontend/**/.next/
+out/
+build/
+
+# env files
+.env
+.env.*
+Frontend/**/.env
+Frontend/**/.env.*
+
+# local databases
+*.db
+
+# reference/template sources and screenshots
+fundraiser-master/
+Frontend/Screenshots/
+
+# logs and caches
+*.log
+*.tsbuildinfo
+
+# OS files
+.DS_Store
